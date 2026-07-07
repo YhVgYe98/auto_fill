@@ -1,0 +1,10 @@
+[
+  {"func": "Open",           "opts": {"url": "https://example.com/login"}},
+  {"func": "ClickButton",    "opts": {"desc": "页面右上角的\"登录\"按钮"}},
+  {"func": "InputText",      "opts": {"desc": "用户名输入框", "text": "alice"}},
+  {"func": "InputText",      "opts": {"desc": "密码输入框",   "text": "hunter2"}},
+  {"func": "Wait",           "opts": {"condition": "页面右上角显示用户头像"}},
+  {"func": "SelectDropdown", "opts": {"dropdown": "\"地区\"下拉菜单", "item": "示例地区", "dy": 200}},
+  {"func": "ScrollPage",     "opts": {"dy": 800}},
+  {"func": "ScrollPage",     "opts": {"desc": "页面右侧的空白区域", "dy": 500}}
+]
